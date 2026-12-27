@@ -1,0 +1,26 @@
+
+round,grand_prix,venue,race_date,has_sprint
+1,Bahrain,Sakhir,2027-03-14,1
+2,Saudi Arabia,Jeddah,2027-03-21,0
+3,Australia,Melbourne,2027-04-04,1
+4,Japan,Suzuka,2027-04-11,1
+5,China,Shanghai,2027-04-18,0
+6,Miami,Miami,2027-05-02,0
+7,Canada,Montreal,2027-05-23,1
+8,Monaco,Monaco,2027-06-06,1
+9,Portugal,Portimao,2027-06-20,0
+10,Great Britain,Silverstone,2027-07-04,1
+11,Austria,Spielberg,2027-07-11,0
+12,Belgium,Spa-Francorchamps,2027-07-25,0
+13,Hungary,Budapest,2027-08-01,0
+14,Italy,Monza,2027-09-05,1
+15,Spain,Madrid,2027-09-12,0
+16,Azerbaijan,Baku,2027-09-26,0
+17,Turkey,Istanbul,2027-10-03,0
+18,Singapore,Singapore,2027-10-10,0
+19,United States,Austin,2027-10-24,0
+20,Mexico,Mexico City,2027-10-31,0
+21,Brazil,Sao Paulo,2027-11-07,1
+22,Las Vegas,Las Vegas,2027-11-20,0
+23,Qatar,Lusail,2027-12-05,1
+24,Abu Dhabi,Yas Marina,2027-12-12,1

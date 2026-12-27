@@ -1,0 +1,23 @@
+driver_name,car_number,constructor,power_unit,driverId,constructorId
+George Russell,63,Mercedes,Mercedes,russell,mercedes
+Andrea Kimi Antonelli,12,Mercedes,Mercedes,antonelli,mercedes
+Charles Leclerc,16,Ferrari,Ferrari,leclerc,ferrari
+Lewis Hamilton,44,Ferrari,Ferrari,hamilton,ferrari
+Max Verstappen,3,Red Bull Racing,Red Bull Ford,max_verstappen,red_bull
+Isack Hadjar,6,Red Bull Racing,Red Bull Ford,hadjar,red_bull
+Oscar Piastri,81,McLaren,Mercedes,piastri,mclaren
+Lando Norris,4,McLaren,Mercedes,norris,mclaren
+Arvid Lindblad,41,Racing Bulls,Red Bull Ford,arvid_lindblad,rb
+Liam Lawson,30,Racing Bulls,Red Bull Ford,lawson,rb
+Pierre Gasly,10,Alpine,Mercedes,gasly,alpine
+Franco Colapinto,43,Alpine,Mercedes,colapinto,alpine
+Oliver Bearman,87,Haas,Ferrari,bearman,haas
+Rafael Camara,50,Haas,Ferrari,rafael_camara,haas
+Nico Hülkenberg,27,Audi,Audi,hulkenberg,audi
+Gabriel Bortoleto,5,Audi,Audi,bortoleto,audi
+Alexander Albon,23,Williams,Mercedes,albon,williams
+Carlos Sainz,55,Williams,Mercedes,sainz,williams
+Lance Stroll,18,Aston Martin,Honda,stroll,aston_martin
+Fernando Alonso,14,Aston Martin,Honda,alonso,aston_martin
+Sergio Perez,11,Cadillac,Ferrari,perez,cadillac
+Valtteri Bottas,77,Cadillac,Ferrari,bottas,cadillac

@@ -1,0 +1,23 @@
+
+{
+    "season": 2027,
+    "regulation_version": "FIA Section A - Issue 01 - 2026-12-10",
+    "race_points": [25, 18, 15, 12, 10, 8, 6, 4, 2, 1],
+    "sprint_points": [8, 7, 6, 5, 4, 3, 2, 1],
+    "fastest_lap_points": 0,
+    "pole_position_points": 0,
+    "minimum_consecutive_laps_without_sc_or_vsc": 2,
+    "reduced_race_points": {
+        "two_laps_to_under_25_percent": [6, 4, 3, 2, 1],
+        "25_to_under_50_percent": [13, 10, 8, 6, 5, 4, 3, 2, 1],
+        "50_to_under_75_percent": [19, 14, 12, 10, 8, 6, 4, 3, 2, 1]
+    },
+    "full_race_points_minimum_distance_pct": 75,
+    "sprint_points_minimum_distance_pct": 50,
+    "championship_tie_break_order": [
+        "total_points",
+        "race_finishing_position_countback",
+        "qualifying_position_countback"
+    ],
+    "dead_heat_policy": "share_combined_position_points_equally"
+}
