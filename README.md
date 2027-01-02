@@ -32,7 +32,8 @@ and World Constructors' Championship standings.
 
 ### Current Development Stack
 
-- Python
+- Python 3.13.9
+- Conda
 - NumPy
 - Pandas
 - Matplotlib
@@ -40,6 +41,22 @@ and World Constructors' Championship standings.
 - Scikit-learn
 - Jupyter Notebooks
 - Git and GitHub
+
+### Development Environment
+
+The project is currently developed using a dedicated
+Conda environment named `f1-predictor`.
+
+- Python: 3.13.9
+- Scikit-learn: 1.7.2
+- Jupyter kernel: Python (F1 Predictor)
+
+The development environment was migrated from Python 3.14.7
+(venv) to Conda after Windows Smart App Control prevented
+a compiled scikit-learn extension from loading.
+
+The Conda environment has been successfully verified using
+linear regression training and prediction.
 
 ### Proposed Deployment Stack
 
@@ -72,9 +89,14 @@ and World Constructors' Championship standings.
 
 Under active development.
 
-The project is currently in the foundation and environment
-configuration phase. No final championship predictions have
-been generated.
+Historical data acquisition for the 2014–2026 Formula 1
+seasons has been completed.
+
+Exploratory data analysis is currently in progress, with
+descriptive statistics, univariate analysis, bivariate
+analysis and multivariate analysis completed.
+
+No final championship predictions have been generated.
 
 ## Author
 
